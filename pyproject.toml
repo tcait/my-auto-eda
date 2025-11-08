@@ -1,0 +1,21 @@
+[project]
+name = "my-auto-eda"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "tcait",email = "tooleycaitlin@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas (>=2.3.3,<3.0.0)",
+    "numpy (>=2.3.4,<3.0.0)"
+]
+
+[project.scripts]
+auto-eda = "my_auto_eda.cli:main"
+auto-eda-serve = "my_auto_eda.server:main"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

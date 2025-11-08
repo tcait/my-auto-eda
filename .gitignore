@@ -1,0 +1,6 @@
+data/
+playarea/
+.my-auto-eda-cache/
+.pytest_cache/
+__pycache__/
+reports/
